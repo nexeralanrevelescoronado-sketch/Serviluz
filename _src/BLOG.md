@@ -29,7 +29,6 @@ Sitio estático generado con `python3 _src/gen.py` (escribe en la raíz del repo
 - Tono claro y cercano, español de México. Un tema nuevo por artículo; no repetir los ya publicados.
 
 ## Temas pendientes (tomar el siguiente, quitarlo de la lista al publicarlo)
-- Iluminación LED para tu negocio: cómo elegir la luz por área
 - Contactos que se calientan o chispean: causas y qué hacer
 - Extensiones y multicontactos: cuándo sí y cuándo es un riesgo
 - Revisión eléctrica antes de comprar o rentar una casa
