@@ -42,4 +42,4 @@ Lo peligroso es lo que las hace botar. La pastilla es la protección: si se bota
 Porque el arranque del compresor jala mucha corriente. Si el circuito está compartido con otros aparatos, o el cable o la pastilla no son los adecuados para ese equipo, se dispara. Lo correcto es un circuito dedicado.
 
 ### ¿Cuánto cuesta que revisen mi tablero?
-La visita con Serví luz cuesta $300. Si hay que reparar o cambiar algo, te cotizamos antes de empezar.
+La visita con Serví luz cuesta $499. Si hay que reparar o cambiar algo, te cotizamos antes de empezar.

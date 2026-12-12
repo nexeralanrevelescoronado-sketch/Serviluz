@@ -54,4 +54,4 @@ Podemos coordinar los trabajos con tus horarios y hacer los cortes de energía e
 Sí: cálculo de cargas, distribución de circuitos, tableros y tierras físicas, tanto para cocinas nuevas como para corregir las existentes.
 
 ### ¿Cuánto cuesta la visita?
-La visita cuesta $300. Después de revisar tu cocina, te cotizamos el trabajo.
+La visita cuesta $499. Después de revisar tu cocina, te cotizamos el trabajo.

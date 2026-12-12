@@ -45,7 +45,7 @@ Si tu problema es que se botan las pastillas cada vez que llueve, revisa tambié
 - Hubo agua dentro de contactos, apagadores o del centro de carga.
 - Los focos suben y bajan de intensidad con frecuencia aun sin tormenta.
 
-En esos casos, no esperes a la siguiente lluvia. En Serví luz atendemos con servicio express en Guadalajara, Zapopan, Tonalá, Tlaquepaque y todo Jalisco; la visita de diagnóstico cuesta $300 y cuentamos con 7 años de experiencia. Llama o escribe por WhatsApp al 33 2827 2152. Si lo que necesitas es una revisión para tu casa, mira nuestro servicio para [residencias](/residencias/).
+En esos casos, no esperes a la siguiente lluvia. En Serví luz atendemos con servicio express en Guadalajara, Zapopan, Tonalá, Tlaquepaque y todo Jalisco; la visita de diagnóstico cuesta $499 y cuentamos con 7 años de experiencia. Llama o escribe por WhatsApp al 33 2827 2152. Si lo que necesitas es una revisión para tu casa, mira nuestro servicio para [residencias](/residencias/).
 
 ## Preguntas frecuentes
 

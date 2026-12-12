@@ -181,9 +181,9 @@ def head(title,desc,path,extra_ld=None,og='/assets/img/og.jpg',pre='',mo=()):
 </head><body>
 '''
 
-FACTS='''<section style="padding:46px 0"><div class="wrap"><div class="facts"><div class="fact rv"><b>7 años</b><span>de experiencia en instalaciones eléctricas</span></div><div class="fact rv"><b>Express</b><span>Te atendemos de inmediato, sin tiempo de espera</span></div><div class="fact rv"><b>$300</b><span>costo de la visita</span></div></div></div></section>'''
+FACTS='''<section style="padding:46px 0"><div class="wrap"><div class="facts"><div class="fact rv"><b>7 años</b><span>de experiencia en instalaciones eléctricas</span></div><div class="fact rv"><b>Express</b><span>Te atendemos de inmediato, sin tiempo de espera</span></div><div class="fact rv"><b>$499</b><span>costo de la visita</span></div></div></div></section>'''
 def cta(msg):
-    return f'''<section id="contacto"><div class="wrap"><div class="cta rv"><span class="eyebrow">Contacto</span><h2>¿Tienes una falla o un proyecto eléctrico?</h2><p>Servicio express: te atendemos de inmediato. Escríbenos por WhatsApp o llámanos, cuéntanos qué necesitas y mándanos fotos si puedes. La visita cuesta $300. Atendemos Guadalajara, Zapopan, Tonalá, Tlaquepaque y todo Jalisco.</p>
+    return f'''<section id="contacto"><div class="wrap"><div class="cta rv"><span class="eyebrow">Contacto</span><h2>¿Tienes una falla o un proyecto eléctrico?</h2><p>Servicio express: te atendemos de inmediato. Escríbenos por WhatsApp o llámanos, cuéntanos qué necesitas y mándanos fotos si puedes. La visita cuesta $499. Atendemos Guadalajara, Zapopan, Tonalá, Tlaquepaque y todo Jalisco.</p>
 <div class="btns"><a class="btn btn-wa" href="{wa(msg)}" rel="noopener">{I('chat')} WhatsApp {TELF}</a><a class="btn btn-primary" href="tel:+52{TEL}">{I('phone')} Llamar ahora</a></div></div></div></section>'''
 
 SERV=[(I('plug'),'Electricista a domicilio','Revisamos y resolvemos fallas eléctricas en tu casa o negocio.'),
@@ -209,7 +209,7 @@ def zonas():
     return '<div class="grid g4">'+''.join(f'<a class="card zone rv" href="{wa("Hola Serví luz, necesito electricista en "+z)}" rel="noopener"><h3>{z}</h3><p>{ZB[z]}</p></a>' for z in ZONAS)+'</div><p class="rv" style="margin-top:22px">¿Estás en otro municipio? También vamos: <strong>cubrimos todo Jalisco</strong>.</p>'
 
 FAQ=[('¿Atienden fuera de Guadalajara?','Sí. Nuestra base fuerte es Guadalajara, Zapopan, Tonalá y Tlaquepaque, pero damos servicio en todo Jalisco. Escríbenos tu municipio por WhatsApp.'),
-('¿Cuánto cuesta un electricista?','La visita tiene un costo de $300. El trabajo se cotiza según la falla o el proyecto; mándanos fotos y una descripción por WhatsApp y te orientamos.'),
+('¿Cuánto cuesta un electricista?','La visita tiene un costo de $499. El trabajo se cotiza según la falla o el proyecto; mándanos fotos y una descripción por WhatsApp y te orientamos.'),
 ('¿Qué tan rápido atienden?','Damos servicio express: te atendemos de inmediato, sin tiempo de espera. Escríbenos o llámanos al 33 2827 2152.'),
 ('¿Hacen instalaciones para restaurantes y negocios?','Sí. Hacemos diseño y distribución eléctrica para cocinas, refrigeración, comedor, locales, oficinas, bodegas e industria.'),
 ('¿Qué hago si se botan las pastillas o huele a quemado?','Desconecta lo que tengas prendido, evita seguir usando ese circuito y llámanos o escríbenos. Revisamos el origen del corto circuito.'),

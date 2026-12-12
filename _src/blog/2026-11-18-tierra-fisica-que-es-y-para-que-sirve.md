@@ -43,4 +43,4 @@ No. El neutro es parte del circuito que regresa la corriente en operación norma
 No es recomendable. Con el adaptador pierdes la protección de la tierra y el aparato queda sin ella aunque parezca que funciona.
 
 ### ¿Cuánto cuesta revisar la tierra?
-La visita cuesta $300. Después de medir y revisar, te cotizamos lo que haga falta.
+La visita cuesta $499. Después de medir y revisar, te cotizamos lo que haga falta.

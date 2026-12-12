@@ -45,7 +45,7 @@ En una casa, el centro de carga suele atender pocos circuitos. En un restaurante
 
 ## Cómo lo revisamos en Serví luz
 
-Con 7 años de experiencia, revisamos el estado del centro de carga, las pastillas, las conexiones y cómo está repartida la carga, y te explicamos con palabras sencillas qué conviene corregir ahora y qué puede esperar. La visita de diagnóstico cuesta $300 y tenemos servicio express en Guadalajara, Zapopan, Tonalá, Tlaquepaque y todo Jalisco. Llama o escribe por WhatsApp al 33 2827 2152.
+Con 7 años de experiencia, revisamos el estado del centro de carga, las pastillas, las conexiones y cómo está repartida la carga, y te explicamos con palabras sencillas qué conviene corregir ahora y qué puede esperar. La visita de diagnóstico cuesta $499 y tenemos servicio express en Guadalajara, Zapopan, Tonalá, Tlaquepaque y todo Jalisco. Llama o escribe por WhatsApp al 33 2827 2152.
 
 ## Preguntas frecuentes
 

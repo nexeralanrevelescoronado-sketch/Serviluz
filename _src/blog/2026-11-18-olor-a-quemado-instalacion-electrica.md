@@ -46,4 +46,4 @@ No te confíes. Que el olor desaparezca no quiere decir que el problema esté re
 No siempre: puede ser un aparato, un cargador o una extensión. Pero como no se sabe a simple vista, lo prudente es desconectar y desenergizar hasta revisar.
 
 ### ¿Cuánto cuesta la visita?
-La visita cuesta $300. Después de revisar, te cotizamos el trabajo antes de hacerlo.
+La visita cuesta $499. Después de revisar, te cotizamos el trabajo antes de hacerlo.

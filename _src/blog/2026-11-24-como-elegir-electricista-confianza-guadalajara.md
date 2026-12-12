@@ -14,7 +14,7 @@ Cuando se va la luz en un cuarto, se bota la pastilla cada rato o huele raro un 
 Una llamada de cinco minutos dice mucho. Un profesional no se molesta porque le preguntes; al contrario, le da gusto que el cliente se interese. Algunas preguntas útiles:
 
 - **¿Cuánto tiempo llevas haciendo este tipo de trabajo?** No necesitas un currículum, pero sí una respuesta clara. En Serví luz tenemos 7 años de experiencia en instalaciones de casas, restaurantes y naves industriales.
-- **¿Qué incluye la visita y cuánto cuesta?** Debe quedar claro desde el inicio. En Serví luz la visita de diagnóstico cuesta $300.
+- **¿Qué incluye la visita y cuánto cuesta?** Debe quedar claro desde el inicio. En Serví luz la visita de diagnóstico cuesta $499.
 - **¿Me das el presupuesto antes de empezar?** Que te explique qué se va a hacer, con qué material y cuánto tiempo tomará.
 - **¿Qué pasa si algo falla después?** Pregunta si da seguimiento al trabajo y cómo contactarlo.
 - **¿Atiendes mi zona?** Trabajamos en Guadalajara, Zapopan, Tonalá, Tlaquepaque y todo Jalisco.
@@ -45,7 +45,7 @@ Si hay humo, chispas fuertes o fuego, no esperes cotizaciones: aléjate, corta l
 
 ## Cómo contactarnos
 
-Si quieres una revisión con alguien que te explique todo antes de empezar, escríbenos o llámanos al 33 2827 2152 (también por WhatsApp). Contamos con servicio express para fallas urgentes y la visita cuesta $300.
+Si quieres una revisión con alguien que te explique todo antes de empezar, escríbenos o llámanos al 33 2827 2152 (también por WhatsApp). Contamos con servicio express para fallas urgentes y la visita cuesta $499.
 
 ## Preguntas frecuentes
 

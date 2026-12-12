@@ -59,7 +59,7 @@ Si tienes un restaurante, revisa también lo que debe tener tu [instalación el�
 - Hueles a quemado o ves humo: sal del lugar y llama al **911**.
 - Vas a remodelar el local y quieres definir dónde va cada luz.
 
-En Serví luz atendemos con servicio express en Guadalajara, Zapopan, Tonalá, Tlaquepaque y todo Jalisco. La visita cuesta $300 y cuentamos con 7 años de experiencia. Llama o escribe por WhatsApp al 33 2827 2152 y te decimos qué conviene en tu local.
+En Serví luz atendemos con servicio express en Guadalajara, Zapopan, Tonalá, Tlaquepaque y todo Jalisco. La visita cuesta $499 y cuentamos con 7 años de experiencia. Llama o escribe por WhatsApp al 33 2827 2152 y te decimos qué conviene en tu local.
 
 ## Preguntas frecuentes
 
@@ -73,4 +73,4 @@ Cambiar una lámpara enchufable o de rosca, con la luz apagada, suele ser sencil
 Normalmente una luz más cálida en el comedor y una más clara en cocina y caja. Lo ideal es definirlo según tu espacio y el ambiente que quieras.
 
 ### ¿Cuánto cuesta cambiar la iluminación de mi local?
-Depende de la cantidad de luminarias, la altura, el estado de la instalación y los materiales. Por eso hacemos una visita de $300 para revisar tu caso y darte una cotización clara.
+Depende de la cantidad de luminarias, la altura, el estado de la instalación y los materiales. Por eso hacemos una visita de $499 para revisar tu caso y darte una cotización clara.

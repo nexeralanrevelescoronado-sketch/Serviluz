@@ -63,7 +63,7 @@ Estas acciones no implican abrir nada ni tocar cables:
 
 Un electricista revisa el estado del contacto y de sus conexiones, la calibre y condición del cable, si el circuito aguanta lo que se le conecta, la protección en el centro de carga y la tierra física. Según lo que encuentre, puede apretar o reemplazar el contacto, corregir conexiones o proponer un circuito independiente. Qué conviene en tu caso depende de la instalación y se define en sitio.
 
-En Serví luz atendemos con servicio express en Guadalajara, Zapopan, Tonalá, Tlaquepaque y todo Jalisco. La visita de diagnóstico cuesta $300 y tenemos 7 años de experiencia. Si es en casa, conoce nuestro servicio para [residencias](/residencias/); si es en un local o cocina, mira lo que hacemos para [restaurantes](/restaurantes/). Llama o escribe por WhatsApp al 33 2827 2152.
+En Serví luz atendemos con servicio express en Guadalajara, Zapopan, Tonalá, Tlaquepaque y todo Jalisco. La visita de diagnóstico cuesta $499 y tenemos 7 años de experiencia. Si es en casa, conoce nuestro servicio para [residencias](/residencias/); si es en un local o cocina, mira lo que hacemos para [restaurantes](/restaurantes/). Llama o escribe por WhatsApp al 33 2827 2152.
 
 ## Preguntas frecuentes
 

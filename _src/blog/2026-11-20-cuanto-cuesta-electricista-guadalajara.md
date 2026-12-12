@@ -1,7 +1,7 @@
 ---
 slug: cuanto-cuesta-electricista-guadalajara
 title: Cuánto cuesta un electricista en Guadalajara: de qué depende
-desc: Cuánto cuesta un electricista en Guadalajara: qué incluye la visita de $300, de qué depende el presupuesto y cómo evitar sorpresas al cotizar.
+desc: Cuánto cuesta un electricista en Guadalajara: qué incluye la visita de $499, de qué depende el presupuesto y cómo evitar sorpresas al cotizar.
 date: 2026-11-20
 cat: Negocios
 img: dev-tablero
@@ -15,7 +15,7 @@ Un contacto que "no funciona" puede ser un tornillo flojo o un cable dañado den
 
 ## Qué incluye la visita de diagnóstico
 
-En Serví luz la visita cuesta $300. Esa visita sirve para que un electricista vaya a tu casa o negocio, revise la falla o el espacio donde quieres trabajar, te explique qué encontró y te dé un presupuesto claro antes de tocar nada. Si decides hacer el trabajo, ya sabes qué se va a hacer y por qué.
+En Serví luz la visita cuesta $499. Esa visita sirve para que un electricista vaya a tu casa o negocio, revise la falla o el espacio donde quieres trabajar, te explique qué encontró y te dé un presupuesto claro antes de tocar nada. Si decides hacer el trabajo, ya sabes qué se va a hacer y por qué.
 
 Lo importante es que quede claro desde el inicio qué cubre la visita y qué no. Pregunta siempre:
 
@@ -52,13 +52,13 @@ Antes de la visita, anota cuándo empezó el problema, qué aparatos estaban con
 
 ## Cotiza con Serví luz
 
-Tenemos 7 años de experiencia y atendemos Guadalajara, Zapopan, Tonalá, Tlaquepaque y todo Jalisco, con servicio express cuando lo necesitas. Escríbenos o llámanos al 33 2827 2152 (también por WhatsApp), cuéntanos qué pasa y agenda tu visita de $300.
+Tenemos 7 años de experiencia y atendemos Guadalajara, Zapopan, Tonalá, Tlaquepaque y todo Jalisco, con servicio express cuando lo necesitas. Escríbenos o llámanos al 33 2827 2152 (también por WhatsApp), cuéntanos qué pasa y agenda tu visita de $499.
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta la visita de un electricista en Serví luz?
 
-La visita de diagnóstico cuesta $300. En ella revisamos tu instalación y te damos un presupuesto claro antes de empezar cualquier trabajo.
+La visita de diagnóstico cuesta $499. En ella revisamos tu instalación y te damos un presupuesto claro antes de empezar cualquier trabajo.
 
 ### ¿El presupuesto final puede cambiar?
 
