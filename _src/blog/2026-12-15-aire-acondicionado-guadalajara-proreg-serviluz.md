@@ -1,11 +1,11 @@
 ---
 slug: aire-acondicionado-guadalajara-proreg-serviluz
 title: Aire acondicionado en Guadalajara: Proreg y Serví luz
-desc: Aire acondicionado en Guadalajara: Proreg da el servicio del equipo y Serví luz revisa la parte eléctrica. Así trabajan juntos para que todo quede seguro.
+desc: Aire acondicionado para negocios en Guadalajara y Zapopan: Proreg da el servicio del equipo y Serví luz revisa la parte eléctrica. Así se complementan.
 date: 2026-12-15
-cat: Casas
+cat: Negocios
 img: dev-casa
-alt: Instalación de un aire acondicionado tipo minisplit en la pared de una casa
+alt: Aire acondicionado tipo minisplit instalado en la pared de un local
 ---
 Cuando se instala o se le da servicio a un aire acondicionado, hay **dos partes que deben quedar bien**: el equipo en sí (instalación, mantenimiento, funcionamiento) y la **instalación eléctrica** que lo alimenta. Muchas fallas que parecen "del aire" en realidad vienen de un circuito que no aguanta, y al revés. Por eso en Serví luz recomendamos trabajar con **Proreg**, empresa aliada que da servicio de aires acondicionados, mientras nosotros nos encargamos de la parte eléctrica.
 
@@ -13,10 +13,10 @@ Cuando se instala o se le da servicio a un aire acondicionado, hay **dos partes 
 
 La división es sencilla y evita que cada quien deje la mitad del trabajo sin revisar:
 
-- **Proreg:** da el servicio del aire acondicionado, es decir, todo lo que tiene que ver con el equipo.
+- **Proreg:** da el servicio del aire acondicionado. En su [página de aire acondicionado comercial en Guadalajara](https://www.proreg.com.mx/aire-acondicionado-comercial-en-guadalajara) indican que instalan minisplits, Multi Split, VRF y equipos cassette, y que dan mantenimiento programado y reparación. También dicen que calculan la capacidad del equipo antes de instalar.
 - **Serví luz:** revisa y atiende la instalación eléctrica que lo alimenta: circuito, protección, contacto y conexión a tierra.
 
-Los servicios específicos, la disponibilidad y la zona de atención de Proreg los confirma la propia empresa cuando la contactas.
+Según la información de Proreg, su servicio está enfocado en negocios (oficinas, locales, restaurantes, consultorios y naves) en **Guadalajara y Zapopan**. Para contactarlos, su teléfono y WhatsApp es el **33 2640 9224**. Precios, garantías y disponibilidad los confirma directamente Proreg.
 
 ## Por qué importa la parte eléctrica de un aire acondicionado
 
@@ -40,9 +40,9 @@ Esto depende de cada lugar, pero normalmente observamos:
 
 Qué se necesita en tu caso solo se puede definir viendo la instalación en sitio; por eso no damos montos ni recomendaciones cerradas sin una revisión.
 
-## Para casas, restaurantes y negocios
+## Para negocios, restaurantes y casas
 
-Los aires acondicionados no solo están en casas. También son parte del día a día en locales, oficinas, cocinas y bodegas, y ahí la carga eléctrica suele ser mayor. Según tu caso, puedes ver lo que hacemos en [residencias](/residencias/), en [restaurantes](/restaurantes/) o en [servicios industriales y negocios](/industrial/).
+En locales, oficinas, cocinas y bodegas, el aire acondicionado trabaja muchas horas y la carga eléctrica suele ser mayor. Según tu caso, puedes ver lo que hacemos en [restaurantes](/restaurantes/), en [servicios industriales y negocios](/industrial/) o, si es para tu hogar, en [residencias](/residencias/).
 
 ## Señales de que conviene revisar la instalación eléctrica
 
@@ -56,7 +56,7 @@ Ante humo o fuego, sal del lugar y llama al **911**. No abras tableros ni manipu
 
 ### ¿Quién instala mi aire acondicionado, Serví luz o Proreg?
 
-El servicio del equipo lo da Proreg. Serví luz se encarga de la parte eléctrica que lo alimenta. Cada empresa confirma directamente sus servicios y su disponibilidad.
+El servicio del equipo lo da Proreg (33 2640 9224). Serví luz se encarga de la parte eléctrica que lo alimenta. Cada empresa confirma directamente sus servicios, precios y disponibilidad.
 
 ### ¿Necesito revisión eléctrica antes de instalar un aire?
 
@@ -68,4 +68,4 @@ La visita de diagnóstico de Serví luz cuesta **$499**. Lo que necesite tu inst
 
 ## Agenda tu revisión eléctrica
 
-Con 7 años de experiencia y servicio express en Guadalajara, Zapopan, Tlaquepaque, Tonalá y todo Jalisco, revisamos la instalación de tu aire acondicionado. Llama o escribe por WhatsApp al **33 2827 2152** y te orientamos para coordinar el servicio con Proreg.
+Con 7 años de experiencia y servicio express en Guadalajara, Zapopan, Tlaquepaque, Tonalá y todo Jalisco, revisamos la instalación de tu aire acondicionado. Llama o escribe por WhatsApp al **33 2827 2152** y te orientamos para coordinar el servicio con Proreg, que atiende negocios en Guadalajara y Zapopan.
