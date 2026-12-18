@@ -1,7 +1,7 @@
 ---
 slug: revision-electrica-antes-de-comprar-o-rentar-casa
 title: Revisión eléctrica antes de comprar o rentar una casa en Guadalajara
-desc: Revisión eléctrica antes de comprar o rentar casa en Guadalajara: qué observar, qué preguntar y cuándo pedir a un electricista que la revise antes de firmar.
+desc: Revisión eléctrica antes de comprar o rentar casa en Guadalajara: qué observar, qué preguntar y cuándo pedir a un electricista revisarla antes de firmar.
 date: 2026-12-18
 cat: Casas
 img: dev-casa
