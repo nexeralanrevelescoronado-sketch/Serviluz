@@ -29,7 +29,6 @@ Sitio estático generado con `python3 _src/gen.py` (escribe en la raíz del repo
 - Tono claro y cercano, español de México. Un tema nuevo por artículo; no repetir los ya publicados.
 
 ## Temas pendientes (tomar el siguiente, quitarlo de la lista al publicarlo)
-- Cámaras de refrigeración: circuitos y protección eléctrica para no perder mercancía
 - Instalación eléctrica en obra nueva y remodelación: qué definir con tu arquitecto
 - Mantenimiento preventivo eléctrico en bodegas y talleres
 - Cargador de auto eléctrico en casa: qué revisar en tu instalación
