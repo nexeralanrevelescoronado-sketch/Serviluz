@@ -29,7 +29,6 @@ Sitio estático generado con `python3 _src/gen.py` (escribe en la raíz del repo
 - Tono claro y cercano, español de México. Un tema nuevo por artículo; no repetir los ya publicados.
 
 ## Temas pendientes (tomar el siguiente, quitarlo de la lista al publicarlo)
-- Mantenimiento preventivo eléctrico en bodegas y talleres
 - Cargador de auto eléctrico en casa: qué revisar en tu instalación
 - Cómo leer tu recibo de la CFE y detectar consumos anormales
 - Focos y lámparas que parpadean: causas y soluciones
